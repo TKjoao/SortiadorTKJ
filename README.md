@@ -256,4 +256,4 @@ Uso livre para fins educacionais e empresariais.
 
 Desenvolvido por **João Takamori**.
 
-Projeto criado para sorteios corporativos da **Flex do Brasil**.
+Projeto criado para sorteios corporativos de qualquer empresa.
