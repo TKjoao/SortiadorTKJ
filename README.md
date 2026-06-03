@@ -1,4 +1,4 @@
-# SortiadorTKJ
+# SorteadorTKJ
 # 🎲 Sorteador Matrix 
 
 Sistema de sorteio de nomes com visual inspirado em Matrix, desenvolvido em HTML, CSS e JavaScript, com leitura de planilhas Excel e controle automático para impedir sorteios repetidos.
